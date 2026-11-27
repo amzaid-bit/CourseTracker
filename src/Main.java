@@ -1,3 +1,8 @@
+/**************************************
+ * Course Tracker Program
+ * Ahmad Zaidan
+ * ************************************/
+
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Scanner;
@@ -110,6 +115,7 @@ public class Main
     public static void main(String[] args) {
         Scanner scnr = new Scanner(System.in);
 
+        //stores courses for user to store data into
         ArrayList<Course> courses = new ArrayList<>();
 
         int numCourses;
@@ -117,6 +123,7 @@ public class Main
         numCourses = scnr.nextInt();
         System.out.println();
 
+        //building array list from user input
         for (int i = 0; i < numCourses; i++) {
             Course newCourse = new Course();
             newCourse.setName(scnr);
@@ -126,17 +133,19 @@ public class Main
             System.out.println();
         }
 
+        //GPA object made to set up calculations
         GPA gpa = new GPA();
-        //GPA gpa = new GPA();
         gpa.setTotalCreditHours(courses);
         gpa.setTotalPoints(courses);
         gpa.calculateGPA();
 
+        //file handling
         try {
             FileWriter outputFile = new FileWriter("gpa.txt");
 
             outputFile.write("Your courses:\n");
 
+            //courses and information are output into a file with formatting
             for (int i = 0; i < numCourses; i++) {
                 String buildString = "    " + courses.get(i).getName() + ", "
                                             + courses.get(i).getCreditHours() + ": "
@@ -144,6 +153,7 @@ public class Main
                 outputFile.write(buildString);
             }
 
+            //GPA is displayed at the end
             String gradePointAverage = String.format("%.2f", gpa.getGPA());
             outputFile.write("Your GPA: " + gradePointAverage);
 
