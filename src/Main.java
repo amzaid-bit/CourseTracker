@@ -127,6 +127,7 @@ public class Main
         }
 
         GPA gpa = new GPA();
+        //GPA gpa = new GPA();
         gpa.setTotalCreditHours(courses);
         gpa.setTotalPoints(courses);
         gpa.calculateGPA();
