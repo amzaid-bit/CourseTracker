@@ -1,6 +1,4 @@
 Your courses:
-    Programming Practicum, 3: 90.0
-    Machine Organization, 4: 80.0
-    Technical Communication, 3: 90.0
-    Linear Algebra, 3: 90.0
-Your GPA: 3.69
+    asdf, 3: 95.0
+    asdf, 3: 78.0
+Your GPA: 2.57
