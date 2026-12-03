@@ -1,7 +1,21 @@
 # Course Tracker
 
-### Summary
+## Summary
 This program allows a user to enter to keep track of their courses, utilizing object oriented programming and file I/O. The program prompts the user for their courses' names, grades earned, and credit hours. A GPA is then calculated, and the information is output into a file called "gpa.txt". The program assumes a 4.0 grade point scale, and ranges of 100-90, 89.99-80, 79.99-70, 69.99-60, 59.99-0, for A, B, C, D, and F, respectively.
 
-### Reflection
+## How it works
+
+### I prompt input from the user
+Prompting is done through the Course classes mutator methods, for the most part. The initial question asking for the number of courses is done in Main. 
+
+<img width="250" height="300" alt="User Input" src="https://github.com/user-attachments/assets/6e783169-65d0-49a1-ab08-70f66ae5af09" />
+
+### {add more here}
+
+### I save the data to a file
+The file has a little bit of formatting. The courses are indented in a list, and the GPA is at the bottom. The file is overwritten every time the program is ran.
+
+<img width="250" height="250" alt="Updated File" src="https://github.com/user-attachments/assets/1716e96d-febd-455f-8d15-2824b2be7fe2" />
+
+## Reflection
 This project was made for me to review some Java programming concepts, and also to explore new concepts such as Java file I/O, and exception handling. To expand on this, I could possibly implement a database to keep track of courses over multiple semesters and update the GPA.
