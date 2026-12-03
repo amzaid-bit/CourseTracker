@@ -72,7 +72,7 @@ class GPA {
     private double gpa;
 
     public GPA() {  //constructor
-        totalCreditHours = 1;  //to avoid divide by zero
+        totalCreditHours = 0;  //to avoid divide by zero
         totalPoints = 0;
         gpa = 0;
     }

@@ -1,4 +1,6 @@
 Your courses:
-    asdf, 3: 95.0
-    asdf, 3: 78.0
-Your GPA: 2.57
+    CS 211, 3: 87.3
+    CS 261, 4: 82.4
+    CS 277, 3: 95.0
+    MATH 218, 3: 92.7
+Your GPA: 3.46
