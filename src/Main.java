@@ -35,6 +35,7 @@ class Course {
         System.out.print("Please enter the grade score: ");
         grade = scnr.nextDouble();
 
+        //assuming that grades range [0,100]
         while (grade < 0 || grade > 100) {
             System.out.println("Invalid grade score.");
             System.out.print("Please enter the grade score: ");
@@ -46,7 +47,8 @@ class Course {
         System.out.print("Please enter the credit hours: ");
         creditHours = scnr.nextInt();
 
-        while (creditHours < 0 || creditHours > 4) {
+        //assuming that courses have [1,4] credit hours
+        while (creditHours < 1 || creditHours > 4) {
             System.out.println("Invalid credit hours.");
             System.out.print("Please enter the credit hours: ");
             creditHours = scnr.nextInt();
@@ -72,7 +74,7 @@ class GPA {
     private double gpa;
 
     public GPA() {  //constructor
-        totalCreditHours = 0;  //to avoid divide by zero
+        totalCreditHours = 0;
         totalPoints = 0;
         gpa = 0;
     }
@@ -87,15 +89,15 @@ class GPA {
         double grade;
         for (int i = 0; i < courses.size(); i++) {
             grade = courses.get(i).getGrade();
-            if (grade < 60) {
+            if (grade < 60) {  //F
                 totalPoints += 0;
-            } else if (grade < 70) {
+            } else if (grade < 70) {  //D
                 totalPoints += courses.get(i).getCreditHours();
-            } else if (grade < 80) {
+            } else if (grade < 80) {  //C
                 totalPoints += 2 * courses.get(i).getCreditHours();
-            } else if (grade < 90) {
+            } else if (grade < 90) {  //B
                 totalPoints += 3 * courses.get(i).getCreditHours();
-            } else {
+            } else {  //A
                 totalPoints += 4 * courses.get(i).getCreditHours();
             }
         }
