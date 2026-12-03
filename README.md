@@ -5,17 +5,19 @@ This program allows a user to enter to keep track of their courses, utilizing ob
 
 ## How it works
 
-### I prompt input from the user
+### The user is prompted for input.
 Prompting is done through the Course classes mutator methods, for the most part. The initial question asking for the number of courses is done in Main. 
 
 <img width="300" height="309" alt="User Input" src="https://github.com/user-attachments/assets/f2e7f842-96f8-433f-927d-156f31024d3c" />
 
-### {add more here}
+### Input is used to calculate GPA
+
+The data in an ArrayList of courses. Then the program iterates through the list, totaling the credits and assigning a grade point to each course. The grade points are multiplied by their respective courses credit hours. The product of the grade scores and respective credit hours is divided by the total amount of credits. The calculation is stored in a GPA object.
 
 ### I save the data to a file
 The file has a little bit of formatting. The courses are indented in a list, and the GPA is at the bottom. The file is overwritten every time the program is ran.
 
-<img width="250" height="250" alt="Updated File" src="https://github.com/user-attachments/assets/1716e96d-febd-455f-8d15-2824b2be7fe2" />
+<img width="300" height="187" alt="Updated GPA" src="https://github.com/user-attachments/assets/a4a0f09a-ab5d-40a3-97d5-e38b09f58f97" />
 
 ## Reflection
 This project was made for me to review some Java programming concepts, and also to explore new concepts such as Java file I/O, and exception handling. To expand on this, I could possibly implement a database to keep track of courses over multiple semesters and update the GPA.
