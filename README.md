@@ -8,7 +8,7 @@ This program allows a user to enter to keep track of their courses, utilizing ob
 ### I prompt input from the user
 Prompting is done through the Course classes mutator methods, for the most part. The initial question asking for the number of courses is done in Main. 
 
-<img width="250" height="300" alt="User Input" src="https://github.com/user-attachments/assets/6e783169-65d0-49a1-ab08-70f66ae5af09" />
+<img width="300" height="309" alt="User Input" src="https://github.com/user-attachments/assets/f2e7f842-96f8-433f-927d-156f31024d3c" />
 
 ### {add more here}
 
