@@ -156,10 +156,10 @@ public class Main
             //GPA is displayed at the end
             String gradePointAverage = String.format("%.2f", gpa.getGPA());
             outputFile.write("Your GPA: " + gradePointAverage);
-
             outputFile.close();
-        } catch (IOException e) {
-            throw new RuntimeException(e);
+        }
+        catch (IOException e) {
+            System.out.println("File couldn't be opened");
         }
 
     }
