@@ -18,6 +18,9 @@ Prompting is done through the Course classes mutator methods, for the most part.
 
 The data in an ArrayList of courses. Then the program iterates through the list, totaling the credits and assigning a grade point to each course. The grade points are multiplied by their respective courses credit hours. The product of the grade scores and respective credit hours is divided by the total amount of credits. The calculation is stored in a GPA object.
 
+<img width="500" height="370" alt="GPA Calculation" src="https://github.com/user-attachments/assets/75e54b54-cb71-4790-9d64-775d1cd0ff83" />
+
+
 ### I save the data to a file
 The file has a little bit of formatting. The courses are indented in a list, and the GPA is at the bottom. The file is overwritten every time the program is ran.
 
