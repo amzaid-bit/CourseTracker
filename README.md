@@ -5,6 +5,10 @@ This program allows a user to enter to keep track of their courses, utilizing ob
 
 ## How it works
 
+[Here is a video explanation of the programs components.](https://drive.google.com/file/d/14pF42SFLv8VrdkHFsN64HsVhqyYYOgFG/view?usp=sharing)
+
+[Here is a video to demonstrate user input and file saving.](https://drive.google.com/file/d/1L3BLdHdZkkVrE1SgPuV670rV60JtV4f2/view?usp=sharing)
+
 ### The user is prompted for input.
 Prompting is done through the Course classes mutator methods, for the most part. The initial question asking for the number of courses is done in Main. 
 
